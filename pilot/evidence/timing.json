@@ -1,0 +1,8 @@
+{
+  "freeze_sha256": "9e4fa7ae7a491614bb20647e88778c02fc2657dc478d5f7c0a46832bfbba2cbb",
+  "generation_seconds": {
+    "base": 13.672,
+    "lora": 11.459
+  },
+  "pair_seconds_including_model_loads": 28.79
+}

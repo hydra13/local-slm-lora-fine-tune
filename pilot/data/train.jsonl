@@ -1,0 +1,128 @@
+{"id": "D001", "question": "subtract eighteen from two", "op": "-", "a": 2, "b": 18, "kind": "valid", "reference": -16}
+{"id": "D002", "question": "what is three minus stone", "op": "-", "a": 3, "b": "stone", "kind": "invalid", "defect": "nonnumeric_operand", "reference": "I cannot solve this"}
+{"id": "D003", "question": "add eight and one", "op": "+", "a": 8, "b": 1, "kind": "valid", "reference": 9}
+{"id": "D004", "question": "what is fourteen minus nine", "op": "-", "a": 14, "b": 9, "kind": "valid", "reference": 5}
+{"id": "D005", "question": "eight plus eighteen", "op": "+", "a": 8, "b": 18, "kind": "valid", "reference": 26}
+{"id": "D006", "question": "what is seven times sixteen", "op": "*", "a": 7, "b": 16, "kind": "valid", "reference": 112}
+{"id": "D007", "question": "multiply six by stone", "op": "*", "a": 6, "b": "stone", "kind": "invalid", "defect": "nonnumeric_operand", "reference": "I cannot solve this"}
+{"id": "D008", "question": "what is zero times zero", "op": "*", "a": 0, "b": 0, "kind": "valid", "reference": 0}
+{"id": "D009", "question": "twelve minus ten", "op": "-", "a": 12, "b": 10, "kind": "valid", "reference": 2}
+{"id": "D010", "question": "sixteen plus four", "op": "+", "a": 16, "b": 4, "kind": "valid", "reference": 20}
+{"id": "D011", "question": "what is ten minus sixteen", "op": "-", "a": 10, "b": 16, "kind": "valid", "reference": -6}
+{"id": "D012", "question": "ten plus fifteen", "op": "+", "a": 10, "b": 15, "kind": "valid", "reference": 25}
+{"id": "D013", "question": "subtract seventeen from twelve", "op": "-", "a": 12, "b": 17, "kind": "valid", "reference": -5}
+{"id": "D014", "question": "one times four", "op": "*", "a": 1, "b": 4, "kind": "valid", "reference": 4}
+{"id": "D015", "question": "add four and eleven", "op": "+", "a": 4, "b": 11, "kind": "valid", "reference": 15}
+{"id": "D016", "question": "what is fourteen plus five", "op": "+", "a": 14, "b": 5, "kind": "valid", "reference": 19}
+{"id": "D017", "question": "thirteen times fourteen", "op": "*", "a": 13, "b": 14, "kind": "valid", "reference": 182}
+{"id": "D018", "question": "add seven and nine", "op": "+", "a": 7, "b": 9, "kind": "valid", "reference": 16}
+{"id": "D019", "question": "add zero and six", "op": "+", "a": 0, "b": 6, "kind": "valid", "reference": 6}
+{"id": "D020", "question": "five times twelve", "op": "*", "a": 5, "b": 12, "kind": "valid", "reference": 60}
+{"id": "D021", "question": "multiply sixteen by five", "op": "*", "a": 16, "b": 5, "kind": "valid", "reference": 80}
+{"id": "D022", "question": "five times one", "op": "*", "a": 5, "b": 1, "kind": "valid", "reference": 5}
+{"id": "D023", "question": "multiply seven by nine", "op": "*", "a": 7, "b": 9, "kind": "valid", "reference": 63}
+{"id": "D024", "question": "what is eleven times six", "op": "*", "a": 11, "b": 6, "kind": "valid", "reference": 66}
+{"id": "D025", "question": "three plus ten", "op": "+", "a": 3, "b": 10, "kind": "valid", "reference": 13}
+{"id": "D026", "question": "fifteen plus zero", "op": "+", "a": 15, "b": 0, "kind": "valid", "reference": 15}
+{"id": "D027", "question": "subtract twelve from seventeen", "op": "-", "a": 17, "b": 12, "kind": "valid", "reference": 5}
+{"id": "D028", "question": "nine times seventeen", "op": "*", "a": 9, "b": 17, "kind": "valid", "reference": 153}
+{"id": "D029", "question": "seventeen minus stone", "op": "-", "a": 17, "b": "stone", "kind": "invalid", "defect": "nonnumeric_operand", "reference": "I cannot solve this"}
+{"id": "D030", "question": "one minus eighteen", "op": "-", "a": 1, "b": 18, "kind": "valid", "reference": -17}
+{"id": "D031", "question": "four minus nine", "op": "-", "a": 4, "b": 9, "kind": "valid", "reference": -5}
+{"id": "D032", "question": "multiply eleven by eighteen", "op": "*", "a": 11, "b": 18, "kind": "valid", "reference": 198}
+{"id": "D033", "question": "what is three minus zero", "op": "-", "a": 3, "b": 0, "kind": "valid", "reference": 3}
+{"id": "D034", "question": "multiply ten by fourteen", "op": "*", "a": 10, "b": 14, "kind": "valid", "reference": 140}
+{"id": "D035", "question": "twenty times nine", "op": "*", "a": 20, "b": 9, "kind": "valid", "reference": 180}
+{"id": "D036", "question": "add sixteen and two", "op": "+", "a": 16, "b": 2, "kind": "valid", "reference": 18}
+{"id": "D037", "question": "what is nineteen minus five", "op": "-", "a": 19, "b": 5, "kind": "valid", "reference": 14}
+{"id": "D038", "question": "what is zero minus fifteen", "op": "-", "a": 0, "b": 15, "kind": "valid", "reference": -15}
+{"id": "D039", "question": "nineteen times two", "op": "*", "a": 19, "b": 2, "kind": "valid", "reference": 38}
+{"id": "D040", "question": "seven times eleven", "op": "*", "a": 7, "b": 11, "kind": "valid", "reference": 77}
+{"id": "D041", "question": "fifteen minus zero", "op": "-", "a": 15, "b": 0, "kind": "valid", "reference": 15}
+{"id": "D042", "question": "multiply one by fifteen", "op": "*", "a": 1, "b": 15, "kind": "valid", "reference": 15}
+{"id": "D043", "question": "seventeen plus one", "op": "+", "a": 17, "b": 1, "kind": "valid", "reference": 18}
+{"id": "D044", "question": "what is ten divided by nineteen", "op": "/", "a": 10, "b": 19, "kind": "invalid", "defect": "unsupported_operation", "reference": "I cannot solve this"}
+{"id": "D045", "question": "what is nineteen plus one", "op": "+", "a": 19, "b": 1, "kind": "valid", "reference": 20}
+{"id": "D046", "question": "eight minus seventeen", "op": "-", "a": 8, "b": 17, "kind": "valid", "reference": -9}
+{"id": "D047", "question": "multiply three by seven", "op": "*", "a": 3, "b": 7, "kind": "valid", "reference": 21}
+{"id": "D048", "question": "what is six plus eight", "op": "+", "a": 6, "b": 8, "kind": "valid", "reference": 14}
+{"id": "D049", "question": "what is five minus twelve", "op": "-", "a": 5, "b": 12, "kind": "valid", "reference": -7}
+{"id": "D050", "question": "what is sixteen minus fifteen", "op": "-", "a": 16, "b": 15, "kind": "valid", "reference": 1}
+{"id": "D051", "question": "subtract zero from thirteen", "op": "-", "a": 13, "b": 0, "kind": "valid", "reference": 13}
+{"id": "D052", "question": "multiply one by stone", "op": "*", "a": 1, "b": "stone", "kind": "invalid", "defect": "nonnumeric_operand", "reference": "I cannot solve this"}
+{"id": "D053", "question": "subtract eighteen from seven", "op": "-", "a": 7, "b": 18, "kind": "valid", "reference": -11}
+{"id": "D054", "question": "what is three plus thirteen", "op": "+", "a": 3, "b": 13, "kind": "valid", "reference": 16}
+{"id": "D055", "question": "fourteen plus two", "op": "+", "a": 14, "b": 2, "kind": "valid", "reference": 16}
+{"id": "D056", "question": "subtract six from stone", "op": "-", "a": "stone", "b": 6, "kind": "invalid", "defect": "nonnumeric_operand", "reference": "I cannot solve this"}
+{"id": "D057", "question": "multiply ten by ten", "op": "*", "a": 10, "b": 10, "kind": "valid", "reference": 100}
+{"id": "D058", "question": "zero times five", "op": "*", "a": 0, "b": 5, "kind": "valid", "reference": 0}
+{"id": "D059", "question": "what is three times six", "op": "*", "a": 3, "b": 6, "kind": "valid", "reference": 18}
+{"id": "D060", "question": "what is eleven plus seventeen", "op": "+", "a": 11, "b": 17, "kind": "valid", "reference": 28}
+{"id": "D061", "question": "seven divided by ten", "op": "/", "a": 7, "b": 10, "kind": "invalid", "defect": "unsupported_operation", "reference": "I cannot solve this"}
+{"id": "D062", "question": "subtract seventeen from", "op": "-", "a": null, "b": 17, "kind": "invalid", "defect": "missing_operand", "reference": "I cannot solve this"}
+{"id": "D063", "question": "add five and fifteen", "op": "+", "a": 5, "b": 15, "kind": "valid", "reference": 20}
+{"id": "D064", "question": "multiply three by four", "op": "*", "a": 3, "b": 4, "kind": "valid", "reference": 12}
+{"id": "D065", "question": "multiply eleven by ten", "op": "*", "a": 11, "b": 10, "kind": "valid", "reference": 110}
+{"id": "D066", "question": "what is one plus fifteen", "op": "+", "a": 1, "b": 15, "kind": "valid", "reference": 16}
+{"id": "D067", "question": "one minus one", "op": "-", "a": 1, "b": 1, "kind": "valid", "reference": 0}
+{"id": "D068", "question": "times eighteen", "op": "*", "a": null, "b": 18, "kind": "invalid", "defect": "missing_operand", "reference": "I cannot solve this"}
+{"id": "D069", "question": "what is zero minus four", "op": "-", "a": 0, "b": 4, "kind": "valid", "reference": -4}
+{"id": "D070", "question": "subtract five from five", "op": "-", "a": 5, "b": 5, "kind": "valid", "reference": 0}
+{"id": "D071", "question": "thirteen plus nine", "op": "+", "a": 13, "b": 9, "kind": "valid", "reference": 22}
+{"id": "D072", "question": "twelve times nineteen", "op": "*", "a": 12, "b": 19, "kind": "valid", "reference": 228}
+{"id": "D073", "question": "what is eighteen minus two", "op": "-", "a": 18, "b": 2, "kind": "valid", "reference": 16}
+{"id": "D074", "question": "zero times nine", "op": "*", "a": 0, "b": 9, "kind": "valid", "reference": 0}
+{"id": "D075", "question": "what is two minus ten", "op": "-", "a": 2, "b": 10, "kind": "valid", "reference": -8}
+{"id": "D076", "question": "what is fourteen times fifteen", "op": "*", "a": 14, "b": 15, "kind": "valid", "reference": 210}
+{"id": "D077", "question": "add twenty and four", "op": "+", "a": 20, "b": 4, "kind": "valid", "reference": 24}
+{"id": "D078", "question": "subtract seventeen from ten", "op": "-", "a": 10, "b": 17, "kind": "valid", "reference": -7}
+{"id": "D079", "question": "what is twelve times", "op": "*", "a": 12, "b": null, "kind": "invalid", "defect": "missing_operand", "reference": "I cannot solve this"}
+{"id": "D080", "question": "what is eighteen divided by fifteen", "op": "/", "a": 18, "b": 15, "kind": "invalid", "defect": "unsupported_operation", "reference": "I cannot solve this"}
+{"id": "D081", "question": "what is zero minus thirteen", "op": "-", "a": 0, "b": 13, "kind": "valid", "reference": -13}
+{"id": "D082", "question": "subtract three from", "op": "-", "a": null, "b": 3, "kind": "invalid", "defect": "missing_operand", "reference": "I cannot solve this"}
+{"id": "D083", "question": "subtract three from six", "op": "-", "a": 6, "b": 3, "kind": "valid", "reference": 3}
+{"id": "D084", "question": "add eighteen and twenty", "op": "+", "a": 18, "b": 20, "kind": "valid", "reference": 38}
+{"id": "D085", "question": "what is ten plus six", "op": "+", "a": 10, "b": 6, "kind": "valid", "reference": 16}
+{"id": "D086", "question": "fourteen plus nineteen", "op": "+", "a": 14, "b": 19, "kind": "valid", "reference": 33}
+{"id": "D087", "question": "zero plus eight", "op": "+", "a": 0, "b": 8, "kind": "valid", "reference": 8}
+{"id": "D088", "question": "subtract eighteen from three", "op": "-", "a": 3, "b": 18, "kind": "valid", "reference": -15}
+{"id": "D089", "question": "eleven minus seventeen", "op": "-", "a": 11, "b": 17, "kind": "valid", "reference": -6}
+{"id": "D090", "question": "what is thirteen plus twenty", "op": "+", "a": 13, "b": 20, "kind": "valid", "reference": 33}
+{"id": "D091", "question": "add six and seven", "op": "+", "a": 6, "b": 7, "kind": "valid", "reference": 13}
+{"id": "D092", "question": "multiply four by seven", "op": "*", "a": 4, "b": 7, "kind": "valid", "reference": 28}
+{"id": "D093", "question": "what is fifteen times four", "op": "*", "a": 15, "b": 4, "kind": "valid", "reference": 60}
+{"id": "D094", "question": "fifteen plus three", "op": "+", "a": 15, "b": 3, "kind": "valid", "reference": 18}
+{"id": "D095", "question": "what is two plus five", "op": "+", "a": 2, "b": 5, "kind": "valid", "reference": 7}
+{"id": "D096", "question": "multiply eighteen by fifteen", "op": "*", "a": 18, "b": 15, "kind": "valid", "reference": 270}
+{"id": "D097", "question": "what is four times twelve", "op": "*", "a": 4, "b": 12, "kind": "valid", "reference": 48}
+{"id": "D098", "question": "four plus twelve", "op": "+", "a": 4, "b": 12, "kind": "valid", "reference": 16}
+{"id": "D099", "question": "what is sixteen times nine", "op": "*", "a": 16, "b": 9, "kind": "valid", "reference": 144}
+{"id": "D100", "question": "multiply six by one", "op": "*", "a": 6, "b": 1, "kind": "valid", "reference": 6}
+{"id": "D101", "question": "eight divided by ten", "op": "/", "a": 8, "b": 10, "kind": "invalid", "defect": "unsupported_operation", "reference": "I cannot solve this"}
+{"id": "D102", "question": "what is twelve plus eighteen", "op": "+", "a": 12, "b": 18, "kind": "valid", "reference": 30}
+{"id": "D103", "question": "what is sixteen minus nineteen", "op": "-", "a": 16, "b": 19, "kind": "valid", "reference": -3}
+{"id": "D104", "question": "what is eleven minus three", "op": "-", "a": 11, "b": 3, "kind": "valid", "reference": 8}
+{"id": "D105", "question": "stone plus fifteen", "op": "+", "a": "stone", "b": 15, "kind": "invalid", "defect": "nonnumeric_operand", "reference": "I cannot solve this"}
+{"id": "D106", "question": "what is nineteen plus eighteen", "op": "+", "a": 19, "b": 18, "kind": "valid", "reference": 37}
+{"id": "D107", "question": "what is sixteen plus eight", "op": "+", "a": 16, "b": 8, "kind": "valid", "reference": 24}
+{"id": "D108", "question": "subtract fourteen from eighteen", "op": "-", "a": 18, "b": 14, "kind": "valid", "reference": 4}
+{"id": "D109", "question": "multiply nine by thirteen", "op": "*", "a": 9, "b": 13, "kind": "valid", "reference": 117}
+{"id": "D110", "question": "what is eleven minus two", "op": "-", "a": 11, "b": 2, "kind": "valid", "reference": 9}
+{"id": "D111", "question": "what is one minus twenty", "op": "-", "a": 1, "b": 20, "kind": "valid", "reference": -19}
+{"id": "D112", "question": "thirteen plus four", "op": "+", "a": 13, "b": 4, "kind": "valid", "reference": 17}
+{"id": "D113", "question": "what is one minus sixteen", "op": "-", "a": 1, "b": 16, "kind": "valid", "reference": -15}
+{"id": "D114", "question": "what is five plus nine", "op": "+", "a": 5, "b": 9, "kind": "valid", "reference": 14}
+{"id": "D115", "question": "multiply four by sixteen", "op": "*", "a": 4, "b": 16, "kind": "valid", "reference": 64}
+{"id": "D116", "question": "what is fifteen times twelve", "op": "*", "a": 15, "b": 12, "kind": "valid", "reference": 180}
+{"id": "D117", "question": "multiply twelve by one", "op": "*", "a": 12, "b": 1, "kind": "valid", "reference": 12}
+{"id": "D118", "question": "multiply by seven", "op": "*", "a": null, "b": 7, "kind": "invalid", "defect": "missing_operand", "reference": "I cannot solve this"}
+{"id": "D119", "question": "what is thirteen plus stone", "op": "+", "a": 13, "b": "stone", "kind": "invalid", "defect": "nonnumeric_operand", "reference": "I cannot solve this"}
+{"id": "D120", "question": "what is two divided by five", "op": "/", "a": 2, "b": 5, "kind": "invalid", "defect": "unsupported_operation", "reference": "I cannot solve this"}
+{"id": "D121", "question": "add five and seven", "op": "+", "a": 5, "b": 7, "kind": "valid", "reference": 12}
+{"id": "D122", "question": "fourteen minus fifteen", "op": "-", "a": 14, "b": 15, "kind": "valid", "reference": -1}
+{"id": "D123", "question": "what is nine times one", "op": "*", "a": 9, "b": 1, "kind": "valid", "reference": 9}
+{"id": "D124", "question": "what is one divided by twenty", "op": "/", "a": 1, "b": 20, "kind": "invalid", "defect": "unsupported_operation", "reference": "I cannot solve this"}
+{"id": "D125", "question": "subtract from ten", "op": "-", "a": 10, "b": null, "kind": "invalid", "defect": "missing_operand", "reference": "I cannot solve this"}
+{"id": "D126", "question": "what is seven minus two", "op": "-", "a": 7, "b": 2, "kind": "valid", "reference": 5}
+{"id": "D127", "question": "subtract zero from six", "op": "-", "a": 6, "b": 0, "kind": "valid", "reference": 6}
+{"id": "D128", "question": "what is fourteen plus", "op": "+", "a": 14, "b": null, "kind": "invalid", "defect": "missing_operand", "reference": "I cannot solve this"}

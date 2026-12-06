@@ -1,0 +1,32 @@
+{
+  "producer": "pilot.score",
+  "status": "complete",
+  "freeze_sha256": "9e4fa7ae7a491614bb20647e88778c02fc2657dc478d5f7c0a46832bfbba2cbb",
+  "test_sha256": "8a308dc04f351949fad84bfdd5511152d1624b26bfdf4ff8258ff8f9857484e6",
+  "metrics": {
+    "numeric": {
+      "base": 1,
+      "lora": 24,
+      "denominator": 24,
+      "difference": 23
+    },
+    "format": {
+      "base": 0,
+      "lora": 23,
+      "denominator": 24,
+      "difference": 23
+    },
+    "refusal": {
+      "base": 0,
+      "lora": 4,
+      "denominator": 6,
+      "difference": 4
+    }
+  },
+  "examples": {
+    "first_addition": "T001",
+    "first_negative_subtraction": "T009",
+    "first_invalid": "T025",
+    "first_difference": "T001"
+  }
+}

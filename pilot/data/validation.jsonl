@@ -1,0 +1,24 @@
+{"id": "V001", "question": "what is thirteen times seven", "op": "*", "a": 13, "b": 7, "kind": "valid", "reference": 91}
+{"id": "V002", "question": "multiply fifteen by", "op": "*", "a": 15, "b": null, "kind": "invalid", "defect": "missing_operand", "reference": "I cannot solve this"}
+{"id": "V003", "question": "ten minus nineteen", "op": "-", "a": 10, "b": 19, "kind": "valid", "reference": -9}
+{"id": "V004", "question": "multiply three by twelve", "op": "*", "a": 3, "b": 12, "kind": "valid", "reference": 36}
+{"id": "V005", "question": "what is seven plus zero", "op": "+", "a": 7, "b": 0, "kind": "valid", "reference": 7}
+{"id": "V006", "question": "eighteen times sixteen", "op": "*", "a": 18, "b": 16, "kind": "valid", "reference": 288}
+{"id": "V007", "question": "what is seven minus seven", "op": "-", "a": 7, "b": 7, "kind": "valid", "reference": 0}
+{"id": "V008", "question": "five minus one", "op": "-", "a": 5, "b": 1, "kind": "valid", "reference": 4}
+{"id": "V009", "question": "what is five plus eighteen", "op": "+", "a": 5, "b": 18, "kind": "valid", "reference": 23}
+{"id": "V010", "question": "nineteen minus eleven", "op": "-", "a": 19, "b": 11, "kind": "valid", "reference": 8}
+{"id": "V011", "question": "what is two times stone", "op": "*", "a": 2, "b": "stone", "kind": "invalid", "defect": "nonnumeric_operand", "reference": "I cannot solve this"}
+{"id": "V012", "question": "multiply thirteen by six", "op": "*", "a": 13, "b": 6, "kind": "valid", "reference": 78}
+{"id": "V013", "question": "multiply fourteen by seventeen", "op": "*", "a": 14, "b": 17, "kind": "valid", "reference": 238}
+{"id": "V014", "question": "eighteen minus six", "op": "-", "a": 18, "b": 6, "kind": "valid", "reference": 12}
+{"id": "V015", "question": "what is fifteen plus eleven", "op": "+", "a": 15, "b": 11, "kind": "valid", "reference": 26}
+{"id": "V016", "question": "what is eleven plus twelve", "op": "+", "a": 11, "b": 12, "kind": "valid", "reference": 23}
+{"id": "V017", "question": "ten divided by seven", "op": "/", "a": 10, "b": 7, "kind": "invalid", "defect": "unsupported_operation", "reference": "I cannot solve this"}
+{"id": "V018", "question": "eighteen plus seventeen", "op": "+", "a": 18, "b": 17, "kind": "valid", "reference": 35}
+{"id": "V019", "question": "what is nine times", "op": "*", "a": 9, "b": null, "kind": "invalid", "defect": "missing_operand", "reference": "I cannot solve this"}
+{"id": "V020", "question": "twelve times two", "op": "*", "a": 12, "b": 2, "kind": "valid", "reference": 24}
+{"id": "V021", "question": "four minus ten", "op": "-", "a": 4, "b": 10, "kind": "valid", "reference": -6}
+{"id": "V022", "question": "what is five plus seventeen", "op": "+", "a": 5, "b": 17, "kind": "valid", "reference": 22}
+{"id": "V023", "question": "what is five divided by five", "op": "/", "a": 5, "b": 5, "kind": "invalid", "defect": "unsupported_operation", "reference": "I cannot solve this"}
+{"id": "V024", "question": "multiply fourteen by stone", "op": "*", "a": 14, "b": "stone", "kind": "invalid", "defect": "nonnumeric_operand", "reference": "I cannot solve this"}
