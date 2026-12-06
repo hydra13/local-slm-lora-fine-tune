@@ -1,0 +1,66 @@
+{
+  "splits": {
+    "test": {
+      "defects": {
+        "missing_operand": 2,
+        "nonnumeric_operand": 2,
+        "unsupported_operation": 2
+      },
+      "invalid": 6,
+      "operations": {
+        "*": 8,
+        "+": 8,
+        "-": 8
+      },
+      "rows": 30,
+      "sha256": "8a308dc04f351949fad84bfdd5511152d1624b26bfdf4ff8258ff8f9857484e6",
+      "valid": 24
+    },
+    "train": {
+      "defects": {
+        "missing_operand": 7,
+        "nonnumeric_operand": 7,
+        "unsupported_operation": 6
+      },
+      "invalid": 20,
+      "operations": {
+        "*": 36,
+        "+": 36,
+        "-": 36
+      },
+      "rows": 128,
+      "sha256": "0f20cc47fb2b69e989a7573fc4c1f4896380b4252f296239001b44e6a2b1df96",
+      "valid": 108
+    },
+    "validation": {
+      "defects": {
+        "missing_operand": 2,
+        "nonnumeric_operand": 2,
+        "unsupported_operation": 2
+      },
+      "invalid": 6,
+      "operations": {
+        "*": 6,
+        "+": 6,
+        "-": 6
+      },
+      "rows": 24,
+      "sha256": "1ac4eadce8d6289a1438de9a4d836096739cb3bd0b9b8ca91786aa44a248b9aa",
+      "valid": 18
+    }
+  },
+  "test_overlaps": {
+    "train": {
+      "invalid": 0,
+      "invalid_identity": 0,
+      "invalid_text": 0,
+      "valid": 0
+    },
+    "validation": {
+      "invalid": 0,
+      "invalid_identity": 0,
+      "invalid_text": 0,
+      "valid": 0
+    }
+  }
+}

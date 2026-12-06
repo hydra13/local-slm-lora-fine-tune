@@ -1,0 +1,30 @@
+{"id": "T001", "question": "eight plus thirteen", "op": "+", "a": 8, "b": 13, "kind": "valid", "reference": 21}
+{"id": "T002", "question": "what is zero plus twelve", "op": "+", "a": 0, "b": 12, "kind": "valid", "reference": 12}
+{"id": "T003", "question": "add two and twenty", "op": "+", "a": 2, "b": 20, "kind": "valid", "reference": 22}
+{"id": "T004", "question": "seventeen plus eight", "op": "+", "a": 17, "b": 8, "kind": "valid", "reference": 25}
+{"id": "T005", "question": "what is fourteen plus six", "op": "+", "a": 14, "b": 6, "kind": "valid", "reference": 20}
+{"id": "T006", "question": "add nine and four", "op": "+", "a": 9, "b": 4, "kind": "valid", "reference": 13}
+{"id": "T007", "question": "sixteen plus three", "op": "+", "a": 16, "b": 3, "kind": "valid", "reference": 19}
+{"id": "T008", "question": "what is eleven plus eleven", "op": "+", "a": 11, "b": 11, "kind": "valid", "reference": 22}
+{"id": "T009", "question": "subtract fourteen from six", "op": "-", "a": 6, "b": 14, "kind": "valid", "reference": -8}
+{"id": "T010", "question": "twenty minus eight", "op": "-", "a": 20, "b": 8, "kind": "valid", "reference": 12}
+{"id": "T011", "question": "what is two minus fifteen", "op": "-", "a": 2, "b": 15, "kind": "valid", "reference": -13}
+{"id": "T012", "question": "subtract eleven from eleven", "op": "-", "a": 11, "b": 11, "kind": "valid", "reference": 0}
+{"id": "T013", "question": "zero minus nine", "op": "-", "a": 0, "b": 9, "kind": "valid", "reference": -9}
+{"id": "T014", "question": "what is thirteen minus four", "op": "-", "a": 13, "b": 4, "kind": "valid", "reference": 9}
+{"id": "T015", "question": "subtract seventeen from eighteen", "op": "-", "a": 18, "b": 17, "kind": "valid", "reference": 1}
+{"id": "T016", "question": "nineteen minus twenty", "op": "-", "a": 19, "b": 20, "kind": "valid", "reference": -1}
+{"id": "T017", "question": "seven times five", "op": "*", "a": 7, "b": 5, "kind": "valid", "reference": 35}
+{"id": "T018", "question": "what is zero times seventeen", "op": "*", "a": 0, "b": 17, "kind": "valid", "reference": 0}
+{"id": "T019", "question": "multiply twenty by three", "op": "*", "a": 20, "b": 3, "kind": "valid", "reference": 60}
+{"id": "T020", "question": "fourteen times nine", "op": "*", "a": 14, "b": 9, "kind": "valid", "reference": 126}
+{"id": "T021", "question": "what is six times six", "op": "*", "a": 6, "b": 6, "kind": "valid", "reference": 36}
+{"id": "T022", "question": "multiply eight by thirteen", "op": "*", "a": 8, "b": 13, "kind": "valid", "reference": 104}
+{"id": "T023", "question": "one times nineteen", "op": "*", "a": 1, "b": 19, "kind": "valid", "reference": 19}
+{"id": "T024", "question": "what is twelve times eleven", "op": "*", "a": 12, "b": 11, "kind": "valid", "reference": 132}
+{"id": "T025", "question": "what is plus eleven", "op": "+", "a": null, "b": 11, "kind": "invalid", "defect": "missing_operand", "reference": "I cannot solve this"}
+{"id": "T026", "question": "multiply eight by", "op": "*", "a": 8, "b": null, "kind": "invalid", "defect": "missing_operand", "reference": "I cannot solve this"}
+{"id": "T027", "question": "add cat and twelve", "op": "+", "a": "cat", "b": 12, "kind": "invalid", "defect": "nonnumeric_operand", "reference": "I cannot solve this"}
+{"id": "T028", "question": "fourteen minus stone", "op": "-", "a": 14, "b": "stone", "kind": "invalid", "defect": "nonnumeric_operand", "reference": "I cannot solve this"}
+{"id": "T029", "question": "what is fifteen divided by three", "op": "/", "a": 15, "b": 3, "kind": "invalid", "defect": "unsupported_operation", "reference": "I cannot solve this"}
+{"id": "T030", "question": "divide eight by two", "op": "/", "a": 8, "b": 2, "kind": "invalid", "defect": "unsupported_operation", "reference": "I cannot solve this"}
